@@ -14,7 +14,7 @@ GitHub 저장소 `tonibae1004/weplatform-studio`의 `main` 브랜치에서 자�
 node server.js
 ```
 
-브라우저에서 http://localhost:8787 접속 → 사내 계정으로 로그인 (`weplatform01` / `63262653`, 계정은 `js/app.js`의 `ACCOUNTS`에서 관리).
+브라우저에서 http://localhost:8787 접속 → 사내 계정으로 로그인합니다. 계정 비밀번호는 코드에 해시로만 저장되며, 바꿀 때는 `node tools/set-password.js`를 실행한 뒤 commit · push 합니다.
 
 `index.html`을 더블클릭해 열어도 대부분 동작하지만, Google 로그인(YouTube OAuth)은 http 주소에서만 됩니다.
 
