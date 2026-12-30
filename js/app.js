@@ -2,7 +2,7 @@
 (() => {
   // 사내 직원용 계정: 비밀번호는 저장하지 않고 PBKDF2-SHA256 해시만 둔다 (공개 저장소)
   // 비밀번호 바꾸기: node tools/set-password.js 실행 후 commit · push
-  const ACCOUNTS = { "weplatform01": { salt: 'c465544b6f9b535159f4b9fec3288b30', hash: 'f8110e1900ddfd83a1941dfffda9a43b95d729dc1bf2afe7c322fb0e98407f22', iter: 310000 } };
+  const ACCOUNTS = { "weplatform01": { salt: 'c07fb20e7a520c00946f0b2bf539b3fb', hash: '1d239b6f8ca487fa32586d715593574cba5f0708b14ef5c26783dfbe1f708033', iter: 310000 } };
   const hex = (buf) => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
   const unhex = (h) => new Uint8Array(h.match(/../g).map(x => parseInt(x, 16)));
   async function checkPw(id, pw) {
